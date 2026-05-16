@@ -6,7 +6,7 @@ O projeto apresenta uma interface moderna, responsiva e focada em conversão de 
 
 ## 🔗 Acesse o projeto
 
-[Ver site publicado](COLOQUE_AQUI_O_LINK_DO_GITHUB_PAGES)
+[Ver site publicado]((https://devguicrm.github.io/DH-Manutencoes/))
 
 ## 📌 Sobre o projeto
 
@@ -62,16 +62,3 @@ dh-manutencoes/
 ## 👨‍💻 Desenvolvedor
 
 Desenvolvido por **Guilherme CRM** como projeto de portfólio Front-end.
-
-
-## Identidade visual
-
-Esta versão utiliza a logo enviada da DH Esquadrias como referência visual, mantendo a proposta do site com o nome **DH Manutenções**.
-
-Perfil de referência: Facebook DH Esquadrias.
-
-Arquivo da logo usado no projeto:
-
-```txt
-img/logo-dh-esquadrias.png
-```
